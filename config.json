@@ -1,0 +1,11 @@
+{
+  "symbol": "BTC/USDT",
+  "timeframe": "15m",
+  "starting_balance": 100.0,
+  "risk_per_trade_pct": 0.5,
+  "max_daily_loss_pct": 2.0,
+  "fee_pct": 0.1,
+  "slippage_pct": 0.05,
+  "refresh_seconds": 60,
+  "paper_mode": true
+}
